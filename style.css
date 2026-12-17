@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --blue: #00e5ff;
+    --purple: #7655ff;
+    --dark: #050816;
+    --card: #101a30;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+span {
+    color: var(--blue);
+}
+
+
+header {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080d20ed;
+    border-bottom: 1px solid #18304b;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font: 800 23px 'Orbitron', sans-serif;
+    letter-spacing: -1px;
+}
+
+.logo i {
+    color: var(--blue);
+    filter: drop-shadow(0 0 10px var(--blue));
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+nav {
+    display: flex;
+    gap: 27px;
+}
+
+nav a {
+    font-size: 13px;
+    color: #b5c3da;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(110deg, var(--blue), var(--purple));
+    padding: 14px 21px;
+    border: 0;
+    border-radius: 6px;
+    color: #050816;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #00e5ff88;
+}
+
+.hero {
+    min-height: 620px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    position: relative;
+    overflow: hidden;
+    background: #050816;
+}
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, #050816 15%, #050816bb 55%, #05081666),
+        url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200") center/cover no-repeat;
+    opacity: .55;
+    z-index: 0;
+}
+
+.hero-text,
+.hero-img {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.tag {
+    color: var(--blue);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+h1, h2 {
+    font: 800 clamp(30px, 4.5vw, 55px) 'Orbitron', sans-serif;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.tag) {
+    color: #a8b6ce;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.hero-img {
+    width: 43%;
+    min-height: 350px;
+}
+
+.float {
+    position: absolute;
+    bottom: -20px;
+    left: -30px;
+    background: #111e36;
+    padding: 17px;
+    border: 1px solid var(--blue);
+    border-radius: 8px;
+    font-size: 11px;
+    color: var(--blue);
+    box-shadow: 0 0 20px #00e5ff33;
+}
+
+
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 55px;
+}
+
+.stats b {
+    display: block;
+    font: 700 20px 'Orbitron', sans-serif;
+    color: var(--blue);
+}
+
+.stats small {
+    font-size: 8px;
+    color: #a8b6ce;
+}
+
+section:not(.hero) {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+#services {
+    background: #090f20;
+}

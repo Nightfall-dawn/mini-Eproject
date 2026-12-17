@@ -1,0 +1,53 @@
+.who-we-are {
+    background: #101820;
+    padding: 100px 10%;
+    color: white;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content h4 {
+    color: #00b8ff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-content h1 {
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.about-content h1 span {
+    display: block;
+    color: #04b4fa;
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.about-content p {
+    color: #b0bec5;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background: #00b8ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #008acb;
+    transform: translateY(-3px);
+}
+body{
+    font-style: italic;
+}
